@@ -1,0 +1,23 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: denny-auto-mcs_app_1
+      APP_PORT: 8080
+
+  app:
+    image: macarooniman/auto-mcs:2.4.1
+    environment:
+      WEB_PORT: "8080"
+      WEB_USERNAME: "root"
+      WEB_PASSWORD: "change-this-password"
+      TZ: "America/Sao_Paulo"
+    stdin_open: true
+    tty: true
+    restart: on-failure
+    volumes:
+      - ${APP_DATA_DIR}/data:/root/.auto-mcs
+    ports:
+      - "7001:7001"
+      - "25565:25565"
