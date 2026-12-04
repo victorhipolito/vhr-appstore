@@ -1,5 +1,5 @@
 manifestVersion: 1
-id: auto-mcs-vhr
+id: vhr-auto-mcs
 name: Auto-Mcs
 tagline: Manger de server de mine
 icon: https://raw.githubusercontent.com/dennysubke/dennys-umbrel-app-gallery/main/denny-auto-mcs/logo.png
